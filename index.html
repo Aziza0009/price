@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прайс Югагрохолдинг</title>
+    <script src="https://telegram.org"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--tg-theme-bg-color, #ffffff);
+            color: var(--tg-theme-text-color, #000000);
+            margin: 0; padding: 15px;
+        }
+        .header { text-align: center; margin-bottom: 20px; }
+        .item {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 10px; border-bottom: 1px solid #ccc;
+        }
+        .price { font-weight: bold; color: #2ecc71; }
+        .btn {
+            background-color: var(--tg-theme-button-color, #3498db);
+            color: var(--tg-theme-button-text-color, #ffffff);
+            border: none; padding: 10px; width: 100%;
+            border-radius: 8px; font-size: 16px; margin-top: 20px; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>🥒 Наш прайс-лист</h2>
+        <p>Актуальные цены тепличного комплекса</p>
+    </div>
+
+    <div class="item">
+        <div>🥒 Огурцы сорта «Бьерн»</div>
+        <div class="price">25 ₽</div>
+    </div>
+    <div class="item">
+        <div>🥒 Томаты Розовые (1 кг)</div>
+        <div class="price">180 ₽</div>
+    </div>
+
+
+    <button class="btn" onclick="closeApp()">Закрыть прайс</button>
+
+    <script>
+        // Инициализируем Web App
+        const tg = window.Telegram.WebApp;
+        tg.expand(); // Разворачиваем на весь экран
+
+        function closeApp() {
+            tg.close(); // Закрыть окно
+        }
+    </script>
+</body>
+</html>
